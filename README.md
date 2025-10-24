@@ -12,9 +12,9 @@ composer install
 ### 4 créer un fichier .env avec les entrées suivantes :
 ```env
 DATABASE_HOST=localhost
-DATABASE_NAME="nom BDD"
-DATABASE_USERNAME="Login de BDD" 
-DATABASE_PASSWORD="Password de la BDD"
+DATABASE_NAME="chocoblast"
+DATABASE_USERNAME=root
+DATABASE_PASSWORD=""
 ```
 ### 5 démarrer le projet :
 ```bash
